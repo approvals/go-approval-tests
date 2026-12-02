@@ -1,0 +1,1 @@
+*errors.errorString: something went wrong
