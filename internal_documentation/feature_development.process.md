@@ -20,6 +20,9 @@ All commits use `scripts/create-commit-message.sh`.
    - Link new docs from `docs/README.md` and `docs/reference/FeatureMap.md`
    - Commit
 
-4. **Release**
+4. **Check Github issues**
+   - Respond and close if needed
+  
+5. **Release**
    - Draft the release message in chat
    - Then follow `internal_documentation/release.process.md`
