@@ -74,6 +74,20 @@ func VerifyString(t core.Failable, s string, opts ...VerifyOptions) {
 	Verify(t, reader, opts...)
 }
 
+// VerifyError approves the type and message of err, formatted as
+// "<type>: <message>". Only the outermost error is described; wrapped errors
+// are not walked. A nil err is written as "<no error>".
+//
+//	VerifyError(t, err)
+func VerifyError(t core.Failable, err error, opts ...VerifyOptions) {
+	t.Helper()
+	text := "<no error>"
+	if err != nil {
+		text = fmt.Sprintf("%T: %s", err, err.Error())
+	}
+	VerifyString(t, text, opts...)
+}
+
 // VerifyXMLStruct Example:
 //
 //	VerifyXMLStruct(t, xml)
