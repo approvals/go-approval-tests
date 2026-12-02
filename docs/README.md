@@ -18,6 +18,7 @@
 
 ## Reference
 
+-   [Feature Map](reference/FeatureMap.md)
 -   [Default Diff Reporter](reference/DiffReporter.md)
 
 ## Explanations
