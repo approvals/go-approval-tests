@@ -11,3 +11,6 @@ See `internal_documentation/commit_notation.md` for what the risk and intention 
 
 ## Tools
 `run_tests.sh`
+
+## Processes
+- New features: `internal_documentation/feature_development.process.md`
