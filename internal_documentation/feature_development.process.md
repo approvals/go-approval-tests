@@ -22,3 +22,4 @@ All commits use `scripts/create-commit-message.sh`.
 
 4. **Release**
    - Draft the release message in chat
+   - Then follow `internal_documentation/release.process.md`

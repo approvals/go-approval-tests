@@ -14,3 +14,4 @@ Pass the full words (e.g. `completely_safe documentation`), not the symbols; see
 
 ## Processes
 - New features: `internal_documentation/feature_development.process.md`
+- Releases: `internal_documentation/release.process.md`
