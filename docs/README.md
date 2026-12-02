@@ -13,6 +13,7 @@
 -   [Custom Namer](how_to/CustomNamer.md)
 -   [Parameterized Tests](how_to/ParameterizedTest.md)
 -   [Scrub Dates](how_to/ScrubDates.md)
+-   [Verify an Error](how_to/VerifyError.md)
 -   [Use the IntelliJ Reporter](how_to/UseIntelliJReporter.md)
 -   [Use the Environment Variable Reporter](how_to/UseEnvironmentVariableReporter.md)
 

@@ -12,8 +12,10 @@ func TestVerifyErrorPlain(t *testing.T) {
 }
 
 func TestVerifyErrorFromStandardLibrary(t *testing.T) {
+	// begin-snippet: verify_error_example
 	_, err := os.Open("missing.yaml")
 	VerifyError(t, err)
+	// end-snippet
 }
 
 func TestVerifyErrorWrappedReportsOnlyOutermost(t *testing.T) {

@@ -14,7 +14,7 @@ What you can do with ApprovalTests.go, one row per feature.
 | Verify | Verify a string or object | [`approvals.VerifyString`, `approvals.Verify`](../../README.md#basic-string-verification) |
 | Verify | Verify each item in a list | `approvals.VerifyAll`, `approvals.VerifyArray` |
 | Verify | Verify a map | `approvals.VerifyMap` |
-| Verify | Verify an exception's message | ❌ missing |
+| Verify | Verify an exception's message | [`approvals.VerifyError`](../how_to/VerifyError.md) |
 | Verify | Verify a file | ❌ missing |
 | Verify | Verify every file in a directory | ❌ missing |
 | Verify | Verify JSON | [`approvals.VerifyJSONBytes`](../../README.md#json) |
