@@ -15,6 +15,7 @@ All commits use `scripts/create-commit-message.sh`.
 
 3. **User docs**
    - Add a how-to in `docs/how_to/`
+   - Code samples in docs come from tests via mdsnippets (`./run-md-snippets.sh`), never hand-written code blocks
    - Add a reference in `docs/reference/` if needed
    - Link new docs from `docs/README.md` and `docs/reference/FeatureMap.md`
    - Commit
