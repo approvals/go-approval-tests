@@ -5,5 +5,9 @@ When you need input on a decision:
 Then have a discussion.
 This formatting applies every time you present a decision, even a quick one — don't let a short or informal-feeling exchange skip it.
 
+## Commit messages
+Use `scripts/create-commit-message.sh` to build every commit message in this repo. Run `bash scripts/create-commit-message.sh <risk> <intention> "<message>"` and use its stdout as the commit message.
+See `internal_documentation/commit_notation.md` for what the risk and intention codes mean.
+
 ## Tools
 `run_tests.sh`
