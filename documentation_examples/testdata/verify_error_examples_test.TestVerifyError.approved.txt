@@ -1,1 +1,1 @@
-*fs.PathError: open missing.yaml: no such file or directory
+*fs.PathError: open missing.yaml: file does not exist

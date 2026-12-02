@@ -18,7 +18,7 @@ Pass the error you got back to `approvals.VerifyError`. It approves the error's 
 ```go
 func TestVerifyError(t *testing.T) {
 	t.Parallel()
-	_, err := os.Open("missing.yaml")
+	_, err := loadConfig("missing.yaml")
 	approvals.VerifyError(t, err)
 }
 ```
@@ -30,7 +30,7 @@ which will produce
 <!-- snippet: verify_error_examples_test.TestVerifyError.approved.txt -->
 <a id='snippet-verify_error_examples_test.TestVerifyError.approved.txt'></a>
 ```txt
-*fs.PathError: open missing.yaml: no such file or directory
+*fs.PathError: open missing.yaml: file does not exist
 ```
 <sup><a href='/documentation_examples/testdata/verify_error_examples_test.TestVerifyError.approved.txt#L1-L1' title='Snippet source file'>snippet source</a> | <a href='#snippet-verify_error_examples_test.TestVerifyError.approved.txt' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->

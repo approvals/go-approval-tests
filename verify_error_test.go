@@ -3,7 +3,7 @@ package approvals
 import (
 	"errors"
 	"fmt"
-	"os"
+	"io/fs"
 	"testing"
 )
 
@@ -12,7 +12,7 @@ func TestVerifyErrorPlain(t *testing.T) {
 }
 
 func TestVerifyErrorFromStandardLibrary(t *testing.T) {
-	_, err := os.Open("missing.yaml")
+	err := &fs.PathError{Op: "open", Path: "missing.yaml", Err: fs.ErrNotExist}
 	VerifyError(t, err)
 }
 

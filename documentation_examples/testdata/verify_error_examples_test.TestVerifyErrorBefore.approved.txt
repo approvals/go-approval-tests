@@ -1,1 +1,1 @@
-open missing.yaml: no such file or directory
+open missing.yaml: file does not exist

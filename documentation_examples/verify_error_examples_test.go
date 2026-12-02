@@ -2,21 +2,21 @@ package documentation_examples_test
 
 import (
 	"fmt"
-	"os"
+	"io/fs"
 	"testing"
 
 	approvals "github.com/approvals/go-approval-tests"
 )
 
+// loadConfig always fails the same way on every OS, so the approved files are portable.
 func loadConfig(path string) (string, error) {
-	_, err := os.Open(path)
-	return "", err
+	return "", &fs.PathError{Op: "open", Path: path, Err: fs.ErrNotExist}
 }
 
 // begin-snippet: verify_error_example
 func TestVerifyError(t *testing.T) {
 	t.Parallel()
-	_, err := os.Open("missing.yaml")
+	_, err := loadConfig("missing.yaml")
 	approvals.VerifyError(t, err)
 }
 
