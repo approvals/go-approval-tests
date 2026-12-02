@@ -7,7 +7,7 @@ This formatting applies every time you present a decision, even a quick one — 
 
 ## Commit messages
 Use `scripts/create-commit-message.sh` to build every commit message in this repo. Run `bash scripts/create-commit-message.sh <risk> <intention> "<message>"` and use its stdout as the commit message.
-See `internal_documentation/commit_notation.md` for what the risk and intention codes mean.
+Pass the full words (e.g. `completely_safe documentation`), not the symbols; see `internal_documentation/commit_notation.md`.
 
 ## Tools
 `run_tests.sh`
